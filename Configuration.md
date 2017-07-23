@@ -5,6 +5,7 @@
 |`containerTypes[]`     | `<ARRAY>` |
 |`serverDebug`          | `<SCALAR>`|
 
+
 ## Item Attributes
 |Option       |          Description                                            |
 |-------------|-----------------------------------------------------------------|
@@ -12,4 +13,5 @@
 |`stock`        | `<SCALAR>` Sets total amount of this item that can be bought. |
 
 
-[#Example configuration](https://github.com/HallyG/HALs_Store/wiki/Configuration-Example)
+## Example
+[Example configuration](https://github.com/HallyG/HALs_Store/wiki/Configuration-Example)
