@@ -32,10 +32,6 @@
 					price = 4500;
 					stock = 100;
 				};
-				class handgrenade {
-					price = 100;
-					stock = 1000;
-				};
 				class launch_O_Titan_F {
 					price = 4500;
 					stock = 100;
