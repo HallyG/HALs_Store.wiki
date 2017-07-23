@@ -1,9 +1,12 @@
 To make an object a trader, add this to its init line:
 ```sqf
 if (isServer) then {
-	[this, "Navigation"] call HALs_store_fnc_addTrader;
+	[this, <store type>] call HALs_store_fnc_addTrader;
 };
 ```
+The store's `type`is an attribute defined in your `description.ext`. 
+See [this](https://github.com/HallyG/HALs_Store/wiki/Configuration) for further details.
+
 ___
 To modify a trader's stock for a particular item, use:
 ```sqf
