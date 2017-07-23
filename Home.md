@@ -1,1 +1,1 @@
-HallyG Equipment Store
+![](http://i.imgur.com/GndRNIe.png)
