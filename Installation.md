@@ -8,3 +8,4 @@
         };
 
         #include "HALs\Addons\Store\dialog\dialog.hpp"
+4. Copy or, if you already have one, merge the stringtable.xml.
