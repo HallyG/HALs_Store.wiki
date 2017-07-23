@@ -4,7 +4,7 @@ if (isServer) then {
 	[this, <store type>] call HALs_store_fnc_addTrader;
 };
 ```
-The store's `type`is an attribute defined in your `description.ext`. 
+The store's `type` is an attribute defined in your `description.ext`. 
 
 See the wiki page, [here](https://github.com/HallyG/HALs_Store/wiki/Configuration), for further details.
 
