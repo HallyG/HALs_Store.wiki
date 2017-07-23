@@ -9,7 +9,7 @@ The store's `type` is an attribute defined in your `description.ext`.
 See the wiki page, [here](https://github.com/HallyG/HALs_Store/wiki/Configuration), for further details.
 
 ___
-To modify a trader's stock for a particular item, use:
+To modify a trader's stock for an item, use:
 ```sqf
 if (isServer) then {
 	[<trader object>, <item classname>, <amount to add or remove>] call HALs_store_fnc_updateStock;
