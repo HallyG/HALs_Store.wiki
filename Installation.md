@@ -4,7 +4,7 @@
 3. Add the following to your `description.ext`:
 
         class cfgFunctions {
-	        #include "HALs\Addons\TimeAcceleration\Functions.cpp"
+	        #include "HALs\Addons\Store\Functions.cpp"
         };
 
         #include "HALs\Addons\Store\dialog\dialog.hpp"
