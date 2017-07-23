@@ -5,7 +5,8 @@ if (isServer) then {
 };
 ```
 The store's `type`is an attribute defined in your `description.ext`. 
-See [this](https://github.com/HallyG/HALs_Store/wiki/Configuration) for further details.
+
+See the wiki page, [here](https://github.com/HallyG/HALs_Store/wiki/Configuration), for further details.
 
 ___
 To modify a trader's stock for a particular item, use:
