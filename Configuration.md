@@ -10,7 +10,7 @@ ___
 |Option        |          Description                                            |
 |--------------|-----------------------------------------------------------------|
 |`displayName` | `<STRING>` Sets the display name for the trader.             |
-|`categories[]`| `<ARRAY>`|
+|`categories[]`| `<ARRAY>` Sets the allowed categories for the trader (array of category classnames)|
 ___
 
 ## Category Attributes
