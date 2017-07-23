@@ -23,8 +23,8 @@ ___
 ## Item Attributes
 |Option       |          Description                                            |
 |-------------|-----------------------------------------------------------------|
-|`price`      | `<SCALAR>` Sets the price for an item (0 ≤ PRICE ≤ 999999).                   |
-|`stock`      | `<SCALAR>` Sets the total amount of this item which can be purchased (0 ≤ STOCK ≤ 999999). |
+|`price`      | `<SCALAR>` Sets the price for an item [0, 999999].                   |
+|`stock`      | `<SCALAR>` Sets the total amount of this item which can be purchased [0, 999999]. |
 ___
 
 
