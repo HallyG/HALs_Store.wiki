@@ -1,5 +1,5 @@
-A trader will have an add action which will be useable once the player is within 4 metres of the trader.
- 
+TODO
+EXPLAIN HOW TO USE
 ___
 To make an object a trader, add this to its init line:
 ```sqf
