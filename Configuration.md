@@ -1,4 +1,4 @@
-HALs Store settings are defined in your description.ext.
+HALs Store settings are defined in your `description.ext`.
 
 
 * cfgHALsStore
@@ -10,7 +10,9 @@ HALs Store settings are defined in your description.ext.
     * Stores
         * store 1
 
-Store Attributes
-___
-Item Attributes
 
+## Item Attributes
+|Option       |          Description                                            |
+|-------------|----------------------------------------------------------------|
+|`price`      | `<SCALAR>` Sets price of this time.                             |
+|`stock`        | `<SCALAR>` Sets total amount of this item that can be bought. |
