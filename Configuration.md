@@ -1,18 +1,12 @@
-HALs Store settings are defined in your `description.ext`.
+### Manually
+1. Create a folder in your mission root folder and name it "HALs". Then create another folder, inside of the "HALs" folder, and call it "Addons".
+2. Download the contents of this repository's folder and place the "TimeAcceleration" folder into the directory you just created.
+3. Add the following to your `description.ext`:
 
+        class cfgFunctions {
+	        #include "HALs\Addons\TimeAcceleration\Functions.cpp"
+        };
 
-* cfgHALsStore
-    * Categories
-        * category 1
-            * item 1
-            * item 2
-        * category 2
-    * Stores
-        * store 1
-
-
-## Item Attributes
-|Option       |          Description                                            |
-|-------------|----------------------------------------------------------------|
-|`price`      | `<SCALAR>` Sets price of this time.                             |
-|`stock`        | `<SCALAR>` Sets total amount of this item that can be bought. |
+## Maintainers
+The people responsible for merging changes to this component or answering potential questions.
+* [HallyG](https://github.com/HallyG)
