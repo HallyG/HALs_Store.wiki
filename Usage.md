@@ -1,3 +1,6 @@
+A trader will have an add action which will be useable once the player is within 4 metres of the trader.
+ 
+___
 To make an object a trader, add this to its init line:
 ```sqf
 if (isServer) then {
@@ -7,7 +10,6 @@ if (isServer) then {
 The store's `type` is an attribute defined in your `description.ext`. 
 
 See the wiki page, [here](https://github.com/HallyG/HALs_Store/wiki/Configuration), for further details.
-
 ___
 To modify a trader's stock for an item, use:
 ```sqf
