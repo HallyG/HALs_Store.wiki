@@ -25,7 +25,7 @@ ___
 |-------------|-----------------------------------------------------------------|
 |`price`      | `<SCALAR>` Sets the price for an item (0 ≤ PRICE ≤ 999,999).                   |
 |`stock`      | `<SCALAR>` Sets the total amount of this item which can be purchased (0 ≤ STOCK ≤ 999,999). |
-
+___
 
 
 ## Example
