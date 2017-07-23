@@ -4,18 +4,21 @@
 |`containerRadius`      | `<SCALAR>` 3D distance, in meters, a container must be from a trader to purchase items to.|
 |`containerTypes[]`     | `<ARRAY>` Sets the allowed types of containers.|
 |`serverDebug`          | `<SCALAR>` Set to **1** to enable dumping information to the report file.|
+___
 
 ## Trader Attributes
 |Option        |          Description                                            |
 |--------------|-----------------------------------------------------------------|
 |`displayName` | `<STRING>` Sets the display name for the trader.             |
 |`categories[]`| `<ARRAY>`|
+___
 
 ## Category Attributes
 |Option        |          Description                                                         |
 |--------------|------------------------------------------------------------------------------|
 |`displayName` | `<STRING>` Sets the display name for the category.                            |
 |`picture`     | `<STRING>` Sets the picture for the category.|
+___
 
 ## Item Attributes
 |Option       |          Description                                            |
