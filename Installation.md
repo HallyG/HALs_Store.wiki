@@ -6,3 +6,5 @@
         class cfgFunctions {
 	        #include "HALs\Addons\TimeAcceleration\Functions.cpp"
         };
+
+        #include "HALs\Addons\Store\dialog\dialog.hpp"
