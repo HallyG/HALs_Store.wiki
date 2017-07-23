@@ -1,3 +1,5 @@
+Add the following to your `description.ext`.
+
 ```hpp
 class cfgHALsStore {
 	containerTypes[] = {"LandVehicle", "Air", "Ship"};
