@@ -15,4 +15,4 @@
         };
 
         #include "HALs\Addons\Store\dialog\dialog.hpp"
-4. Copy or, if you already have one, merge the stringtable.xml.
+4. Copy or merge (if you already have one) the stringtable.xml.
