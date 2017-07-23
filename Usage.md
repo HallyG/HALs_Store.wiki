@@ -25,3 +25,8 @@ To add or remove funds from a player, use:
 [<object>, <amount to add or remove>] call HALs_money_fnc_addFunds;
 ```
 ___
+To check a player's funds, use:
+```sqf
+[<object>] call HALs_money_fnc_getFunds;
+```
+___
