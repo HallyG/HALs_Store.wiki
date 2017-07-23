@@ -1,3 +1,3 @@
 ![](http://i.imgur.com/GndRNIe.png)
 
-<img src="http://i.imgur.com/g2fnrEp.png" width="4096">
+<img src="http://i.imgur.com/g2fnrEp.png" width="16384">
