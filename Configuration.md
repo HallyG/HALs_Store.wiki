@@ -1,4 +1,4 @@
-HALs Store settings are defined in your 'description.ext'.
+HALs Store settings are defined in your description.ext.
 
 
 * cfgHALsStore
@@ -9,3 +9,8 @@ HALs Store settings are defined in your 'description.ext'.
         * category 2
     * Stores
         * store 1
+
+Store Attributes
+___
+Item Attributes
+
