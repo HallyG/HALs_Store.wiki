@@ -1,7 +1,8 @@
 TODO
 EXPLAIN HOW TO USE
 
-<img src="http://i.imgur.com/CymkpFM.png">
+![]("http://i.imgur.com/CymkpFM.png")
+
 ___
 To make an object a trader, add this to its init line:
 ```sqf
