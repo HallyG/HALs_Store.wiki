@@ -16,3 +16,8 @@ if (isServer) then {
 };
 ```
 ___
+To add or remove funds from a player, use:
+```sqf
+[<object>, <amount to add or remove>] call HALs_money_fnc_addFunds;
+```
+___
