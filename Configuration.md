@@ -14,7 +14,7 @@ class cfgHALsStore {
 	
 	class stores {
 		class store1 {
-			displayName = "STORE 1";
+			displayName = "RANDOM STORE NAME";
 			categories[] = {"category1", "category2", ...};
 		};
 		class store2 {};
