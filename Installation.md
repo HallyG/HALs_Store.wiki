@@ -6,13 +6,12 @@
 
 
 ## Manually
-1. Create a folder in your mission root folder and name it "HALs".
-2. Download the contents of this repository's folder and place them into the directory you just created.
-3. Add the following to your `description.ext`:
+1. Download the contents of this repository's folder and place them into your mission root folder.
+2. Add the following to your `description.ext`:
 
         class cfgFunctions {
 	        #include "HALs\Addons\Store\Functions.cpp"
         };
 
         #include "HALs\Addons\Store\dialog\dialog.hpp"
-4. Copy or merge (if you already have one) the stringtable.xml.
+3. Copy or merge (if you already have one) the stringtable.xml.
