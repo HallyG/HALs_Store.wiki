@@ -6,7 +6,7 @@
 
 
 ## Manually
-1. Download the contents of this repository's folder and place the "HALs" folder into your root mission folder.
+1. Download the contents of this repository and place the "HALs" folder into your root mission directory.
 2. Add the following to your `description.ext`:
 
         class cfgFunctions {
