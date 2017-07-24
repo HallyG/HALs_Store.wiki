@@ -1,3 +1,33 @@
+## Example Configuration
+[Example configuration](https://github.com/HallyG/HALs_Store/wiki/Configuration-Example)
+
+
+## Settings
+```hpp
+
+class cfgHALsStore {
+	class categories {
+		class category1 {
+			class itemclassname1 {};
+			class itemclassname2 {};
+			...
+		};
+		class category2 {};
+		...
+	};
+	
+	class stores {
+		class store1 {
+			displayName = "STORE 1";
+			categories[] = {"category1", "category2", ...};
+		};
+		class store2 {};
+		...
+	};		
+};
+```
+The config name for an item must be the same as the item's `cfgWeapons` or `cfgVehicles` classname.
+
 ## Module Attributes
 | Option                |          Description                                            |
 |-----------------------|-----------------------------------------------------------------|
@@ -26,7 +56,3 @@ ___
 |`price`      | `<SCALAR>` Sets the price for an item [0, 999999].                   |
 |`stock`      | `<SCALAR>` Sets the total amount of this item which can be purchased [0, 999999]. |
 ___
-
-
-## Example
-[Example configuration](https://github.com/HallyG/HALs_Store/wiki/Configuration-Example)
