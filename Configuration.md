@@ -37,7 +37,7 @@ ___
 |`serverDebug`          | `<SCALAR>` Set to **1** to enable dumping information to the report file.|
 ___
 
-## Trader Attributes
+## Store Attributes
 |Option        |          Description                                            |
 |--------------|-----------------------------------------------------------------|
 |`displayName` | `<STRING>` Sets the display name for the trader.             |
