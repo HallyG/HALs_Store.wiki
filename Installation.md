@@ -6,10 +6,12 @@
 
 
 ## Manually
-1. Download the contents of this repository's folder and place them into your root mission folder.
+1. Download the contents of this repository's folder and place the "HALs" folder into your root mission folder.
 2. Add the following to your `description.ext`:
 
         class cfgFunctions {
+	        #include "HALs\Core\Functions.cpp"
+	        #include "HALs\Addons\Money\Functions.cpp"
 	        #include "HALs\Addons\Store\Functions.cpp"
         };
 
