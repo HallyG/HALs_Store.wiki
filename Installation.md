@@ -16,4 +16,4 @@
         };
 
         #include "HALs\Addons\Store\dialog\dialog.hpp"
-3. Copy or merge (if you already have one) the stringtable.xml.
+3. Copy or merge (if you already have one) the `stringtable.xml` into your root mission directory.
