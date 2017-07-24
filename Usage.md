@@ -1,5 +1,3 @@
-TODO
-EXPLAIN HOW TO USE
 
 ![](http://i.imgur.com/CymkpFM.png)
 ___
