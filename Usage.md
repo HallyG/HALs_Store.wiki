@@ -1,5 +1,8 @@
 
 ![](http://i.imgur.com/CymkpFM.png)
+
+[Using the store in-game #1](https://www.youtube.com/watch?v=1BsyU3mmyLw)
+[Using the store in-game #2](https://www.youtube.com/watch?v=GZ_PueYQs8Q)
 ___
 To make an object a trader, add this to its init line:
 ```sqf
