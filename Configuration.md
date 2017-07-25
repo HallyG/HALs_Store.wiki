@@ -6,7 +6,7 @@ List of commands used by remoteExec:
 * HALs_store_fnc_update
 ___
 ## Settings
-
+The following is placed in your `description.ext`.
 ```hpp
 
 class cfgHALsStore {
