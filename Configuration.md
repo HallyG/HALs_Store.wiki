@@ -30,7 +30,7 @@ class cfgHALsStore {
 	};		
 };
 ```
-The config name for an item must be the same as the item's `cfgWeapons` or `cfgVehicles` classname.
+The config name for an item must be the same as the item's classname in `cfgWeapons` or `cfgVehicles`.
 ___
 
 ## Module Attributes
