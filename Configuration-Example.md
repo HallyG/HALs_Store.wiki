@@ -1,6 +1,10 @@
 Add the following to your `description.ext`.
 
 ```hpp
+class cfgHALsMoney {
+	startingFunds = 1337;
+};
+
 class cfgHALsStore {
 	containerTypes[] = {"LandVehicle", "Air", "Ship"};
 	containerRadius = 10;
