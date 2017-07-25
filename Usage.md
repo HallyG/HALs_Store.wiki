@@ -28,9 +28,3 @@ To check a player's funds, use:
 [<object>] call HALs_money_fnc_getFunds;
 ```
 ___
-List of commands used by remoteExec:
-* HALs_money_fnc_addFunds
-* HALs_store_fnc_purchase
-* HALs_store_fnc_systemChat
-* HALs_store_fnc_addAction
-* HALs_store_fnc_update
