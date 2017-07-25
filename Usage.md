@@ -9,6 +9,8 @@ if (isServer) then {
 ```
 The store's `type` is a class defined in your `description.ext`. 
 
+NB. The trader must be a CargoNet object (in game). This will be fixed soon.
+
 See the wiki page, [here](https://github.com/HallyG/HALs_Store/wiki/Configuration), for further details.
 ___
 To modify a trader's stock for an item, use:
