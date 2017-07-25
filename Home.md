@@ -1,4 +1,4 @@
-## HALs Equipment Store
+## HALs Store
 Adds an Equipment (buy menu) dialog in to any ARMA 3 mission such that players can buy equipment, using an in-game currency system, defined by the mission maker.
 
 * Easily configurable Store; define your own traders and categories in your description.ext.
