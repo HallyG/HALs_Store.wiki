@@ -6,7 +6,7 @@
 [Using the store in-game #2](https://www.youtube.com/watch?v=GZ_PueYQs8Q)
 ___
 # Functions
-___
+
 To make an object a trader, add this to its init line:
 ```sqf
 if (isServer) then {
