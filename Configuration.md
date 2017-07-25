@@ -8,7 +8,9 @@ ___
 ## Settings
 The following pseudo-code is any example of what is placed in your `description.ext`.
 ```hpp
-
+class cfgHALsMoney {
+	startingFunds = 1337;
+};
 class cfgHALsStore {
 	class categories {
 		class category1 {
