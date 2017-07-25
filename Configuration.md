@@ -1,5 +1,3 @@
-## Settings
-
 List of commands used by remoteExec:
 * HALs_money_fnc_addFunds
 * HALs_store_fnc_purchase
@@ -7,6 +5,7 @@ List of commands used by remoteExec:
 * HALs_store_fnc_addAction
 * HALs_store_fnc_update
 ___
+## Settings
 
 ```hpp
 
