@@ -31,6 +31,10 @@ class cfgHALsStore {
 };
 ```
 The config name for an item must be the same as the item's classname in `cfgWeapons` or `cfgVehicles`.
+
+## Example
+[Example Settings](https://github.com/HallyG/HALs_Store/wiki/Configuration-Example)
+
 ___
 
 ## Module Attributes
@@ -61,6 +65,5 @@ ___
 |`price`      | `<SCALAR>` Sets the price for an item [0, 999999].                   |
 |`stock`      | `<SCALAR>` Sets the total amount of this item which can be purchased [0, 999999]. |
 ___
-## Example
-[Example configuration](https://github.com/HallyG/HALs_Store/wiki/Configuration-Example)
+
 
