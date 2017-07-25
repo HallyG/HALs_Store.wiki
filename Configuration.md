@@ -32,7 +32,7 @@ class cfgHALsStore {
 ```
 The config name for an item must be the same as the item's classname in `cfgWeapons` or `cfgVehicles`.
 
-## Example
+## Example Settings
 [Example Settings](https://github.com/HallyG/HALs_Store/wiki/Configuration-Example)
 
 ___
