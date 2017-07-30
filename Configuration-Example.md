@@ -18,6 +18,7 @@ class cfgHALsStore {
 			class launch_NLAW_F {
 				price = 2500;
 				stock = 100;
+				description = "<t color='#ff0000'>Where has my beer gone?</t>";
 			};
 			class launch_RPG32_F {
 				price = 1500;
