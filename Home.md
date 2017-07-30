@@ -9,4 +9,4 @@ Adds an Equipment (buy menu) dialog in to any ARMA 3 mission such that players
 * Helpful dialog which indicates the current load of a container in addition to how much space the selected item will occupy in that container.
 * The dialog utilises checkboxes (default: all deselected) which allow the user to filter items dependent on preset conditions (affordable, in stock, compatible with equipped weapons).
 
-![](http://i.imgur.com/GndRNIe.png)
+![](http://i.imgur.com/lcWfb5Q.png)
