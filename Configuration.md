@@ -66,6 +66,7 @@ ___
 |-------------|-----------------------------------------------------------------|
 |`price`      | `<SCALAR>` Sets the price for an item [0, 999999].                   |
 |`stock`      | `<SCALAR>` Sets the total amount of this item which can be purchased [0, 999999]. |
+|`description`| `<STRING>` Sets the description for an item. Overrides in game description. Supports structured text. |
 ___
 
 
