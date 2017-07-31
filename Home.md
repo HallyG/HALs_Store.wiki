@@ -8,5 +8,9 @@ Adds an Equipment (buy menu) dialog in to any ARMA 3 mission such that players
 * Purchase items to nearby vehicles or even to the player's backpack, uniform and vest.
 * Helpful dialog which indicates the current load of a container in addition to how much space the selected item will occupy in that container.
 * The dialog utilises checkboxes (default: all deselected) which allow the user to filter items dependent on preset conditions (affordable, in stock, compatible with equipped weapons).
+* The dialog utilises progress bars to show the user the stats of the currently selected backpack/optic/uniform/vest or weapon.
+  * Weapons include: Accuracy, Impact, Rate of Fire and Range.
+  * Equipment stats include: Ballistic Protection, Explosion Resistance and Maximum load.
+  * Optics stats include: Zoom.
 
 ![](http://i.imgur.com/Xj0dWjl.png)
