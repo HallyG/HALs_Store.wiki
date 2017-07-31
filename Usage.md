@@ -4,6 +4,10 @@
 [Using the store in-game #1](https://www.youtube.com/watch?v=1BsyU3mmyLw)
 
 [Using the store in-game #2](https://www.youtube.com/watch?v=GZ_PueYQs8Q)
+
+Notes
+* The addAction on the trader will only show up if the player is on foot and within 5 meters of the trader.
+* Vehicles can have items purchased to them if they are of a certain type (defined by the mission maker) and within a certain distance (defined by the mission maker) of the trader.
 ___
 # Functions
 
