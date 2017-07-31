@@ -6,7 +6,7 @@
 [Using the store in-game #2](https://www.youtube.com/watch?v=GZ_PueYQs8Q)
 
 Notes
-* The addAction on the trader will only show up if the player is on foot and within 5 meters of the trader.
+* The trader's addAction will only show if the player is on foot and within 5 meters of the trader.
 * Vehicles can have items purchased to them if they are of a certain type (defined by the mission maker) and within a certain distance (defined by the mission maker) of the trader.
 ___
 # Functions
@@ -40,3 +40,15 @@ To check a player's funds, use:
 [<object>] call HALs_money_fnc_getFunds;
 ```
 ___
+Sales have not been fully implemented yet, however you can set the "HALs_store_trader_sale" variable on a trader to force a sale.
+* HALs_store_trader_sale takes a scalar value between 0 and +1, where, for example, 0.45 is a 45% [off] sale.
+* HALs_store_trader_sale default value is 0 (no sale).
+```sqf
+//To set a sale:
+TRADEROBJECT setVariable ["HALs_store_trader_sale", 0.45];
+
+//To get the current sale:
+(TRADEROBJECT getVariable ["HALs_store_trader_sale", 0]) min 1 max 0;
+```
+___
+
