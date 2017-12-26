@@ -8,7 +8,7 @@ class cfgHALsMoney {
 class cfgHALsStore {
 	containerTypes[] = {"LandVehicle", "Air", "Ship"};
 	containerRadius = 10;
-	serverDebug = 1;
+	debug = 1;
 	
 	class categories {
 		class launchers {
