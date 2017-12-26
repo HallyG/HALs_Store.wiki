@@ -6,11 +6,8 @@ List of commands used by remoteExec:
 * HALs_store_fnc_update
 ___
 ## Settings
-The following pseudo-code is any example of what is placed in your `description.ext`.
+The following pseudo-code is any example of what is placed in your HALs_Store `config.hpp`.
 ```hpp
-class cfgHALsMoney {
-	startingFunds = 1337;
-};
 class cfgHALsStore {
 	class categories {
 		class category1 {
@@ -44,7 +41,7 @@ ___
 |-----------------------|-----------------------------------------------------------------|
 |`containerRadius`      | `<SCALAR>` 3D distance, in meters, a container must be from a trader to purchase items to.|
 |`containerTypes[]`     | `<ARRAY>` Sets the allowed types of useable containers.|
-|`serverDebug`          | `<SCALAR>` Set to **1** to enable dumping information to the report file. Monitors when an item is purchased and when stock is updated.|
+|`debug`          | `<SCALAR>` Set to **1** to enable dumping information to the report file. Monitors when an item is purchased and when stock is updated.|
 ___
 
 ## Store Attributes
