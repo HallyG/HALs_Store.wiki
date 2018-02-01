@@ -16,4 +16,9 @@
         };
 
         #include "HALs\Addons\Store\dialog\dialog.hpp"
+
+        class cfgHALsAddons {
+	        enableLog = 1;
+	        #include "HALs\Addons\config.hpp"
+        };
 3. Copy or merge (if you already have one) the `stringtable.xml` into your root mission directory.
