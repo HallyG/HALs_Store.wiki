@@ -8,17 +8,17 @@
 ## Manually
 1. Download the contents of this repository and place the "HALs" folder into your root mission directory.
 2. Add the following to your `description.ext`:
+```hpp
+#define HALs_DEF_INIT
+	#include "HALs\Addons\Main\config.hpp"
+#undef HALs_DEF_INIT
 
-        class cfgFunctions {
-	        #include "HALs\Core\Functions.cpp"
-	        #include "HALs\Addons\Money\Functions.cpp"
-	        #include "HALs\Addons\Store\Functions.cpp"
-        };
+class CfgFunctions {
+	#include "HALs\Core\Functions.cpp"
 
-        #include "HALs\Addons\Store\dialog\dialog.hpp"
-
-        class cfgHALsAddons {
-	        enableLog = 1;
-	        #include "HALs\Addons\config.hpp"
-        };
+	#define HALs_DEF_FUNCTIONS
+		#include "HALs\Addons\Main\config.hpp"
+	#undef HALs_DEF_FUNCTIONS
+};
+```
 3. Copy or merge (if you already have one) the `stringtable.xml` into your root mission directory.
