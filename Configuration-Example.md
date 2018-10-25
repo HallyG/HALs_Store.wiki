@@ -1,10 +1,27 @@
-Add the following to your `description.ext`.
+Add the following to your `description.ext`
+```hpp
+#define HALs_DEF_INIT
+	#include "HALs\Addons\Main\config.hpp"
+#undef HALs_DEF_INIT
 
+class CfgFunctions {
+	#include "HALs\Core\Functions.cpp"
+
+	#define HALs_DEF_FUNCTIONS
+		#include "HALs\Addons\Main\config.hpp"
+	#undef HALs_DEF_FUNCTIONS
+};
+```
+
+Add the following to your `HALs/Addons/Money/config.hpp`
 ```hpp
 class cfgHALsMoney {
 	startingFunds = 1337;
 };
+```
 
+Add the following to your `HALs/Addons/Store/config.hpp`
+```hpp
 class cfgHALsStore {
 	containerTypes[] = {"LandVehicle", "Air", "Ship"};
 	containerRadius = 10;
