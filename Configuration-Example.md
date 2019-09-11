@@ -14,6 +14,7 @@ class CfgFunctions {
 ```
 
 Add the following to your `HALs/Addons/Money/config.hpp`
+
 ```hpp
 class cfgHALsMoney {
 	startingFunds = 1337;
@@ -21,11 +22,14 @@ class cfgHALsMoney {
 ```
 
 Add the following to your `HALs/Addons/Store/config.hpp`
+<details><summary>Reveal hidden contents</summary>
+<p>
+
 ```hpp
 class cfgHALsStore {
 	containerTypes[] = {"LandVehicle", "Air", "Ship"};
 	containerRadius = 10;
-	currencySymbol = "£";
+	currencySymbol = "$";
 	debug = 1;
 	
 	class categories {
@@ -657,3 +661,5 @@ class cfgHALsStore {
 	};
 };
 ```
+</p>
+</details>
