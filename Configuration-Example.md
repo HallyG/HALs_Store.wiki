@@ -30,6 +30,7 @@ class cfgHALsStore {
 	containerTypes[] = {"LandVehicle", "Air", "Ship"};
 	containerRadius = 10;
 	currencySymbol = "$";
+	sellFactor = 0.5;
 	debug = 1;
 	
 	class categories {
