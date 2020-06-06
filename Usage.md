@@ -1,12 +1,11 @@
 ![](https://i.imgur.com/918sDby.png)
 
-[Buying items to vehicles from the store](https://www.youtube.com/watch?v=1BsyU3mmyLw)
+## Videos
+1. [Selling items to the store](https://www.youtube.com/watch?v=2O66o2ubQqk)
+2. [Buying items from the store](https://www.youtube.com/watch?v=GZ_PueYQs8Q)
+3. [Buying items to vehicles from the store](https://www.youtube.com/watch?v=1BsyU3mmyLw)
 
-[Buying items from the store](https://www.youtube.com/watch?v=GZ_PueYQs8Q)
-
-[Selling items to the store](https://www.youtube.com/watch?v=2O66o2ubQqk)
-
-Notes
+## Notes
 * The trader's addAction will only show if the player is on foot and within 5 meters of the trader.
 * Vehicles can have items purchased to them if they are of a certain type (defined by the mission maker) and within a certain distance (defined by the mission maker) of the trader.
 ___
