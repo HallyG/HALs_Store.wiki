@@ -1,10 +1,10 @@
-* Not updated for v1.4
+![](https://i.imgur.com/918sDby.png)
 
-![](http://i.imgur.com/CymkpFM.png)
+[Buying items to vehicles from the store](https://www.youtube.com/watch?v=1BsyU3mmyLw)
 
-[Using the store in-game #1](https://www.youtube.com/watch?v=1BsyU3mmyLw)
+[Buying items from the store](https://www.youtube.com/watch?v=GZ_PueYQs8Q)
 
-[Using the store in-game #2](https://www.youtube.com/watch?v=GZ_PueYQs8Q)
+[Selling items to the store](https://www.youtube.com/watch?v=2O66o2ubQqk)
 
 Notes
 * The trader's addAction will only show if the player is on foot and within 5 meters of the trader.
