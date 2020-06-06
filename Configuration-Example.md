@@ -21,10 +21,7 @@ class cfgHALsMoney {
 };
 ```
 
-Add the following to your `HALs/Addons/Store/config.hpp`
-<details><summary>Reveal hidden contents</summary>
-<p>
-
+Add the following to your `HALs/Addons/Store/config.hpp`:
 ```hpp
 class cfgHALsStore {
 	containerTypes[] = {"LandVehicle", "Air", "Ship"};
@@ -662,5 +659,3 @@ class cfgHALsStore {
 	};
 };
 ```
-</p>
-</details>
