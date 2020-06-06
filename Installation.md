@@ -1,11 +1,11 @@
-## Manually (out of the box)
+## Out of the box
 1. Download the latest .zip from the [release section](https://github.com/HallyG/HALs_Store/releases).
 2. Extract the .zip file to your ArmA 3 mission directory (e.g. `My Documents/Arma 3/missions`).
 3. Go into the in-game editor and then select Virtual Reality followed by `HALs_Store.VR`.
 
 
 
-## Manually
+## Manual
 1. Download the contents of this repository and place the `HALs` folder into your root mission directory.
 2. Add the following to your `description.ext`
 ```hpp
