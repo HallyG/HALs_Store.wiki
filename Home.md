@@ -18,4 +18,4 @@ HALs Store adds a weapon store to any mission in ARMA 3. This provides players w
 * Helpful progress bars indicate the current load of a container, and the space available after purchase.
 * Filter available items with preset conditions (compatible with equipped weapons, available for purchase).
 * Progress bars show various stats about the available weapons and equipment.
-  * For example: `Ballistic Protection, Explosion Resistance, Impact, Accuracy`
+  * e.g. `Ballistic Protection, Explosion Resistance, Impact, Accuracy`
