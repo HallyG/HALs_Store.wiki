@@ -21,4 +21,4 @@ class CfgFunctions {
 	#undef HALs_DEF_FUNCTIONS
 };
 ```
-3. Copy or merge (if you already have one) the `stringtable.xml` into your root mission directory.
+3. Copy or merge the `stringtable.xml` into your root mission directory.
