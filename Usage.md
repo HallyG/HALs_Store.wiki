@@ -30,13 +30,13 @@ if (isServer) then {
 ```
 ___
 ## Player
-### Add money to player
+### Add money
 To add or remove money from a player:
 ```sqf
 [<unit>, <+/- amount>] call HALs_money_fnc_addFunds;
 ```
 
-### Get player's money
+### Get money
 To check a player's funds, use:
 ```sqf
 [<unit>] call HALs_money_fnc_getFunds;
