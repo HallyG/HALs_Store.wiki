@@ -8,6 +8,7 @@ Commands used by **remoteExec**:
 * `HALs_store_fnc_update`
 ___
 ## Settings
+### Store
 The following pseudo-code is any example of the configuration found in `HALs\Addons\store\config.hpp`.
 ```hpp
 class cfgHALsStore {
