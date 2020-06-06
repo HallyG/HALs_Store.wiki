@@ -11,43 +11,36 @@ Notes
 * Vehicles can have items purchased to them if they are of a certain type (defined by the mission maker) and within a certain distance (defined by the mission maker) of the trader.
 ___
 # Functions
-
-To make an object a trader, add this to its init line:
+## Trader
+### Add Trader
+To make an object a trader, add this to its init:
 ```sqf
 if (isServer) then {
 	[this, <store type>] call HALs_store_fnc_addTrader;
 };
 ```
-The store's `type` is a class defined in your `description.ext`. 
+The store's `type` is a class defined in your `description.ext` or `config.hpp`. See [here](https://github.com/HallyG/HALs_Store/wiki/Configuration) for further details. This will automatically create the addAction required to open the store.
 
-See the wiki page, [here](https://github.com/HallyG/HALs_Store/wiki/Configuration), for further details.
-___
-To modify a trader's stock for an item, use:
+### Change Stock
+To modify the stock of an item in a trader:
 ```sqf
 if (isServer) then {
-	[<trader object>, <item classname>, <amount to add or remove>] call HALs_store_fnc_updateStock;
+	[<trader>, <item>, <+/- amount>] call HALs_store_fnc_updateStock;
 };
 ```
 ___
-To add or remove funds from a player, use:
+## Player
+### Add money to player
+To add or remove money from a player:
 ```sqf
-[<object>, <amount to add or remove>] call HALs_money_fnc_addFunds;
+[<unit>, <+/- amount>] call HALs_money_fnc_addFunds;
 ```
-___
+
+### Get player's money
 To check a player's funds, use:
 ```sqf
-[<object>] call HALs_money_fnc_getFunds;
+[<unit>] call HALs_money_fnc_getFunds;
 ```
 ___
-Sales have not been fully implemented yet, however you can set the "HALs_store_trader_sale" variable on a trader to force a sale.
-* HALs_store_trader_sale takes a scalar value between 0 and +1, where, for example, 0.45 is a 45% [off] sale.
-* HALs_store_trader_sale default value is 0 (no sale).
-```sqf
-//To set a sale:
-TRADEROBJECT setVariable ["HALs_store_trader_sale", 0.45];
 
-//To get the current sale:
-(TRADEROBJECT getVariable ["HALs_store_trader_sale", 0]) min 1 max 0;
-```
-___
 
