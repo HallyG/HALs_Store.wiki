@@ -1,18 +1,21 @@
 ## HALs Store
-Adds an Equipment (buy menu) dialog in to any ARMA 3 mission such that players can buy equipment, using an in-game currency system, defined by the mission maker.
+<p align="center">
+    <img src="https://i.imgur.com/oDomu4g.png">
+</p>
 
-* Easily configurable Store; define your own traders and categories in your description.ext.
-  * In order to sell an item, the store must stock it.
-* Each Trader can have its own categories (eg: Handguns, Magazines, Backpacks) each with their own items.
-* Items have their own prices; if the player does not have enough money for an item, the ite﻿m cannot be purchased.
-* Items h﻿ave their own stock; if there is no stock for an item, the item cannot be purchased.
-* Items have their own descriptions (taken from the in-game config files) but can have their own custom ﻿description which supports structured text.
-* Purchase items to nearby vehicles or even to the player, the player's backpack, uniform and vest.
-* Helpful dialog which indicates the current load of a container in addition to how much space the selected item will occupy in that container.
-* The dialog utilises checkboxes (default: all deselected) which allow the user to filter items with preset conditions (sell, available for purchase, compatible with equipped weapons).
-* The dialog utilises progress bars to show the user the stats of the currently selected backpack/optic/uniform/vest or weapon.
-  * Weapons include: Accuracy, Impact, Rate of Fire and Range.
-  * Equipment stats include: Ballistic Protection, Explosion Resistance and Maximum load.
-  * Optics stats include: Zoom.
+### Overview
+HALs Store adds a weapon store to any mission in ARMA 3. This provides players with the opportunity to buy and sell equipment or weapons from stores defined by the mission maker.
 
-![](http://i.imgur.com/Xj0dWjl.png)
+### Details
+* Easily configurable store; define your own traders and the items they buy and sell in `description.ext`.
+* In-game currency system, fully integrated with the money objects available in the editor.
+* Each Trader has its own categories, each with their own items.
+  * e.g. `Handguns, Magazines, Backpacks`
+* Items have prices and can only be purchased if the player has sufficient money.
+* Stores have stock - an item can only be purchased if it is stocked.
+* Items can be purchased from the trader to the player, their equipment or nearby vehicles.
+* Items can be sold to the trader from the player, their equipment or nearby vehicles.
+* Helpful progress bars indicate the current load of a container, and the space available after purchase.
+* Filter available items with preset conditions (compatible with equipped weapons, available for purchase).
+* Progress bars show various stats about the available weapons and equipment.
+  * For example: `Ballistic Protection, Explosion Resistance, Impact, Accuracy`
