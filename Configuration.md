@@ -1,21 +1,34 @@
-List of commands used by remoteExec:
-* HALs_money_fnc_addFunds
-* HALs_store_fnc_purchase
-* HALs_store_fnc_sell
-* HALs_store_fnc_systemChat
-* HALs_store_fnc_addAction
-* HALs_store_fnc_update
+## CfgRemoteExec
+Commands used by **remoteExec**:
+* `HALs_money_fnc_addFunds`
+* `HALs_store_fnc_addAction`
+* `HALs_store_fnc_purchase`
+* `HALs_store_fnc_sell`
+* `HALs_store_fnc_systemChat`
+* `HALs_store_fnc_update`
 ___
 ## Settings
-The following pseudo-code is any example of what is placed in your HALs_Store `config.hpp`.
+The following pseudo-code is any example of the configuration found in `HALs\Addons\store\config.hpp`.
 ```hpp
 class cfgHALsStore {
+	containerTypes[] = {"LandVehicle", "Air", "Ship"};
+	containerRadius = 10;
+	currencySymbol = "$";
+	sellFactor = 0.5;
+	debug = 1;
+
 	class categories {
 		class category1 {
-			class itemclassname1 {};
-			class itemclassname2 {};
+			class classname1 {
+				price = 1337;
+				stock = 1;
+				description = "<t size='1' shadow='2' color='#FFB217'>yeet.</t>"
+			};
+
+			class classname2 {};
 			...
 		};
+
 		class category2 {};
 		...
 	};
@@ -25,19 +38,20 @@ class cfgHALsStore {
 			displayName = "RANDOM STORE NAME";
 			categories[] = {"category1", "category2", ...};
 		};
+
 		class store2 {};
 		...
 	};		
 };
 ```
-The config name for an item must be the same as the item's classname in `cfgWeapons` or `cfgVehicles`.
+The config name for an item must be the same as the item's classname in `cfgWeapons` or `cfgVehicles`. Please note that an item can only appear once in the `categories` class.
 
-## Example Settings
-[Example Settings](https://github.com/HallyG/HALs_Store/wiki/Configuration-Example)
+## Example
+[Example Configuration](https://github.com/HallyG/HALs_Store/wiki/Configuration-Example)
 
 ___
-
-## Module Attributes
+## Attributes
+### Module
 | Option                |          Description                                            |
 |-----------------------|-----------------------------------------------------------------|
 |`containerRadius`      | `<SCALAR>` 3D distance, in meters, a container must be from a trader to purchase items to.|
@@ -47,21 +61,21 @@ ___
 |`debug`          | `<SCALAR>` Set to **1** to enable dumping information to the report file. Monitors when an item is purchased and when stock is updated.|
 ___
 
-## Store Attributes
+### Store
 |Option        |          Description                                            |
 |--------------|-----------------------------------------------------------------|
 |`displayName` | `<STRING>` Sets the display name for the trader.             |
 |`categories[]`| `<ARRAY>` Sets the allowed categories for the trader (array of category classnames)|
 ___
 
-## Category Attributes
+### Category
 |Option        |          Description                                                         |
 |--------------|------------------------------------------------------------------------------|
 |`displayName` | `<STRING>` Sets the display name for the category.                            |
 |`picture`     | `<STRING>` Sets the picture for the category.|
 ___
 
-## Item Attributes
+### Item
 |Option       |          Description                                            |
 |-------------|-----------------------------------------------------------------|
 |`price`      | `<SCALAR>` Sets the price for an item [0, 999999].                   |
