@@ -58,7 +58,7 @@ ___
 |`containerRadius`      | `<SCALAR>` 3D distance, in meters, a container must be from a trader to purchase items to.|
 |`containerTypes[]`     | `<ARRAY>` Sets the allowed types of useable containers.|
 |`currencySymbol`     | `<STRING>` Sets the symbol used when displaying money.|
-|`sellFactor `     | `<SCALAR>` Factor applied to item price when sold.|
+|`sellFactor `     | `<SCALAR>` Percentage of the buy price used to calculate the sell price [0, 1].|
 |`debug`          | `<SCALAR>` Set to **1** to enable dumping information to the report file. Monitors when an item is purchased and when stock is updated.|
 ___
 
