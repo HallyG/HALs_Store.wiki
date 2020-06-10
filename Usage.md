@@ -20,11 +20,25 @@ if (isServer) then {
 ```
 The store's `type` is a class defined in your `description.ext` or `config.hpp`. See [here](https://github.com/HallyG/HALs_Store/wiki/Configuration) for further details. This will automatically create the addAction required to open the store.
 
+For example:
+```sqf
+if (isServer) then {
+	[this, "Weapon"] call HALs_store_fnc_addTrader;
+};
+```
+
 ### Change Stock
 To modify the stock of an item in a trader:
 ```sqf
 if (isServer) then {
 	[<trader>, <item>, <+/- amount>] call HALs_store_fnc_updateStock;
+};
+```
+
+For example:
+```sqf
+if (isServer) then {
+	[trader1, "hgun_Pistol_heavy_01_F", 15] call HALs_store_fnc_updateStock;
 };
 ```
 ___
@@ -35,10 +49,18 @@ To add or remove money from a player:
 [<unit>, <+/- amount>] call HALs_money_fnc_addFunds;
 ```
 
+For example:
+```sqf
+[player, 1337] call HALs_money_fnc_addFunds;
+```
 ### Get money
 To check a player's funds, use:
 ```sqf
 [<unit>] call HALs_money_fnc_getFunds;
+```
+For example:
+```sqf
+_money = [player] call HALs_money_fnc_addFunds;
 ```
 ___
 
