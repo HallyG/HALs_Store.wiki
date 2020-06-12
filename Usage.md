@@ -3,6 +3,7 @@ Here are some topics to get you started with HALs Store:
   * [Using the Store](#using-the-store)
   * [Scripts](#scripts)
   * [Functions](#functions)
+  * [Variables](#variables)
 ___
 
 # Using the Store
@@ -78,5 +79,19 @@ For example:
 _money = [player] call HALs_money_fnc_addFunds;
 ```
 ___
+# Variables
+These are some variables that can be access by mission makers.
 
-
+## Player
+### Retrieve current trader
+This variable stores the current trader that the player is interacting with. If the player is not using a store, this variable is nil.
+```sqf
+_currentTrader = player getVariable ["HALs_store_trader_current", objNull];
+```
+___
+## Trader
+### Set discount
+This variable is defines the current discount that a trader offers on all purchases. The value must be between 0 and 1; 0, no discount and 1, items are free.
+```sqf
+_trader setVariable ["HALs_store_trader_sale", 0.2, true]; // 20% discount
+```
