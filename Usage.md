@@ -97,3 +97,10 @@ This variable defines the current discount that a trader offers on all purchases
 ```sqf
 _trader setVariable ["HALs_store_trader_sale", 0.2, true]; // 20% discount
 ```
+---
+### Set sell factor
+This variable is used to calculate how much an item can be sold for: `HALs_store_sellFactor * <item buy price>`. The value must be between 0 and 1.
+```sqf
+HALs_store_sellFactor = 0.5; // Items sell for 50% of their buy price
+```
+___
