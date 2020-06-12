@@ -16,7 +16,6 @@ ___
     - [Category](#category)
     - [Item](#item)
 * [HALs Money](#hals-money)
-  + [Example](#example-1)
   + [Attributes](#attributes-1)
     - [Module](#module-1)
 
@@ -103,9 +102,6 @@ class cfgHALsMoney {
 	oldManItemsPrice[] = {50, 150, 300, 600};
 };
 ```
-
-### Example
-[Example Configuration](https://github.com/HallyG/HALs_Store/wiki/Money-Configuration-Example)
 ___
 ### Attributes
 #### Module
