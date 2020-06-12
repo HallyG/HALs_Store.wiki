@@ -1,6 +1,6 @@
 ## HALs Store
 <p align="center">
-    <img src="https://i.imgur.com/oDomu4g.png">
+    <img src="https://i.imgur.com/YRHy6UX.png">
 </p>
 
 ### Overview
