@@ -90,8 +90,10 @@ _currentTrader = player getVariable ["HALs_store_trader_current", objNull];
 ```
 ___
 ## Trader
-### Set discount
-This variable is defines the current discount that a trader offers on all purchases. The value must be between 0 and 1; 0, no discount and 1, items are free.
+### Set trader discount
+(WARNING: this feature is WIP)
+
+This variable defines the current discount that a trader offers on all purchases. The value must be between 0 and 1; 0, no discount and 1, items are free.
 ```sqf
 _trader setVariable ["HALs_store_trader_sale", 0.2, true]; // 20% discount
 ```
