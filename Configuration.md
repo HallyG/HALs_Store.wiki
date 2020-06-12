@@ -113,5 +113,4 @@ ___
 |-----------------------|-----------------------------------------------------------------|
 |`startingFunds `      | `<SCALAR>` Sets the player's starting money [0, 999999].|
 |`oldManItemsPrice[]`     | `<ARRAY>` Sets the money added when the corresponding old man money object is picked up. Money objects: `Money_bunch`, `Money_roll`, `Money_stack` and `Money`.<br>`[<SCALAR> price [0, 999999], <SCALAR> price [0, 999999], <SCALAR> price [0, 999999], <SCALAR> price [0, 999999]`.|
-|`debug`          | `<SCALAR>` Set to **1** to enable dumping information to the report file. Monitors when an item is purchased and when stock is updated.|
 ___
