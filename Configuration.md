@@ -1,7 +1,7 @@
 ## CfgRemoteExec
 Commands used by **remoteExec**:
 * `HALs_money_fnc_addFunds`
-* `HALs_store_fnc_addAction`
+* `BIS_fnc_holdActionAdd`
 * `HALs_store_fnc_purchase`
 * `HALs_store_fnc_sell`
 * `HALs_store_fnc_systemChat`
