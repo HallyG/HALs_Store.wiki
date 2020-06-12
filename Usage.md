@@ -1,15 +1,29 @@
+# Overview
+Here are some topics to get you started with HALs Store:
+  * [Using the Store](#using-the-store)
+  * [Scripts](#useful-scripts)
+  * [Functions](#functions)
+___
+
+# Using the Store
 ![](https://i.imgur.com/918sDby.png)
 
 ## Videos
 1. [Selling items to the store](https://www.youtube.com/watch?v=2O66o2ubQqk)
 2. [Buying items from the store](https://www.youtube.com/watch?v=GZ_PueYQs8Q)
 3. [Buying items to vehicles from the store](https://www.youtube.com/watch?v=1BsyU3mmyLw)
+4. [Picking up Money](https://www.youtube.com/watch?v=lM2ZKQX9BDQ)
 
 ## Notes
 * The trader's addAction will only show if the player is on foot and within 5 meters of the trader.
-* Vehicles can have items purchased to them if they are of a certain type (defined by the mission maker) and within a certain distance (defined by the mission maker) of the trader.
+* Vehicles can have items purchased to them if they are within a certain distance (defined by the mission maker) of the current trader.
+___
+# Scripts
+Some useful scripts for mission makers (e.g. adding money when the player kills or loots a unit) can be found [here](https://github.com/HallyG/HALs_Store/wiki/Useful-Scripts).
 ___
 # Functions
+These are some functions that can be used by mission makers.
+
 ## Trader
 ### Add Trader
 To make an object a trader, add this to its init:
@@ -26,7 +40,7 @@ if (isServer) then {
 	[this, "Weapon"] call HALs_store_fnc_addTrader;
 };
 ```
-
+---
 ### Change Stock
 To modify the stock of an item in a trader:
 ```sqf
@@ -53,6 +67,7 @@ For example:
 ```sqf
 [player, 1337] call HALs_money_fnc_addFunds;
 ```
+---
 ### Get money
 To check a player's funds, use:
 ```sqf
