@@ -48,7 +48,7 @@ class cfgHALsStore {
 The config name for an item must be the same as the item's classname in `cfgWeapons` or `cfgVehicles`. Please note that an item can only appear once in the `categories` class.
 
 ## Example
-[Example Configuration](https://github.com/HallyG/HALs_Store/wiki/Configuration-Example)
+[Example Configuration](https://github.com/HallyG/HALs_Store/wiki/Store-Configuration-Example)
 
 ___
 ## Attributes
