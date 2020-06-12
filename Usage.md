@@ -1,7 +1,7 @@
 # Overview
 Here are some topics to get you started with HALs Store:
   * [Using the Store](#using-the-store)
-  * [Scripts](#useful-scripts)
+  * [Scripts](#scripts)
   * [Functions](#functions)
 ___
 
