@@ -78,6 +78,16 @@ For example:
 ```sqf
 _money = [player] call HALs_money_fnc_addFunds;
 ```
+---
+### Open store
+To open a particular store for a player (without checking distance from trader or if the player is on foot):
+```sqf
+[<trader>] call HALs_store_fnc_openStore;
+```
+For example:
+```sqf
+[trader1] call HALs_store_fnc_openStore;
+```
 ___
 # Variables
 These are some variables that can be access by mission makers.
