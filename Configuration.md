@@ -2,7 +2,7 @@
 Commands used by **remoteExec**:
 * `HALs_money_fnc_addFunds`
 * `BIS_fnc_holdActionAdd`
-* `HALs_store_fnc_purchase`
+* `HALs_store_fnc_addActionTrader`
 * `HALs_store_fnc_sell`
 * `HALs_store_fnc_systemChat`
 * `HALs_store_fnc_update`
