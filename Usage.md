@@ -30,15 +30,22 @@ These are some functions that can be used by mission makers.
 To make an object a trader, add this to its init:
 ```sqf
 if (isServer) then {
-	[this, <store type>] call HALs_store_fnc_addTrader;
+	[this, <store type>, <target>] call HALs_store_fnc_addTrader;
 };
 ```
-The store's `type` is a class defined in your `description.ext` or `config.hpp`. See [here](https://github.com/HallyG/HALs_Store/wiki/Configuration) for further details. This will automatically create the addAction required to open the store.
+The parameter `store type` is a class defined in your `description.ext` or `config.hpp`. See [here](https://github.com/HallyG/HALs_Store/wiki/Configuration) for further details.
+
+The parameter `target` is optional and it determines who has the addAction required to open the store. This parameter accepts the same values as those used for the `target` parameter for the commands [remoteExec](https://community.bistudio.com/wiki/remoteExec) and [remoteExecCall](https://community.bistudio.com/wiki/remoteExecCall). The default value for this parameter is `0` - all players will have the addAction.
 
 For example:
 ```sqf
 if (isServer) then {
 	[this, "Weapon"] call HALs_store_fnc_addTrader;
+};
+```
+```sqf
+if (isServer) then {
+	[trader1, "Weapon", west] call HALs_store_fnc_addTrader;
 };
 ```
 ---
@@ -49,12 +56,10 @@ if (isServer) then {
 	[<trader object>, <target>] call HALs_store_fnc_addActionTrader;
 };
 ```
-The values accepted by `target` are the same as those used by `remoteExec` or `remoteExecCall`. The function `HALs_store_fnc_addActionTrader` will be `remoteExecCall`d to the target.
-
 For example:
 ```sqf
 if (isServer) then {
-	[trader1, west] call HALs_store_fnc_addActionTrader; // Adds action to all west units
+	[trader1, west] call HALs_store_fnc_addActionTrader;
 };
 ```
 ---
