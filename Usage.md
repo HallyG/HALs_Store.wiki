@@ -42,6 +42,25 @@ if (isServer) then {
 };
 ```
 ---
+### Add Open Store action
+To add an open store action to certain players:
+```sqf
+if (isServer) then {
+	[<trader object>, <target>] call HALs_store_fnc_addActionTrader;
+};
+```
+The values accepted by `target` are the same as those used by `remoteExec` or `remoteExecCall`. If `target` is a boolean, the addAction will be added locally. Otherwise, the `HALs_store_fnc_addActionTrader` will be `remoteExecCall`d to the target.
+
+For example:
+```sqf
+if (isServer) then {
+	[trader1, west] call HALs_store_fnc_addActionTrader; // Adds action to all west units
+};
+```
+---
+
+
+
 ### Change Stock
 To modify the stock of an item in a trader:
 ```sqf
